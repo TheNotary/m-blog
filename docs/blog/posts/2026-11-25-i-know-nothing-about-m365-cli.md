@@ -9,17 +9,18 @@ Sometimes I "vibe code" things, and it's difficult to look back at my knowledge 
 
 <!-- more -->
 
-build the solution I generated.  Youtube influencers... and the term really... gave "vibe coding" a bad name. Also it's often used as a pejorative.  I do this frequently, anytime someone mentions something not working right, I'll usually remark "vibe coded X" where X can be anything: bicycles, drive through microphones, airplanes (when they're shaky).  In this post I'm using the term mostly to describe building software without taking a moment to wrap your head around it.  As a "means" it's nothing to be proud of... but as a technique used to produce something that's actually nice, well, it's honestly a powerful tool.  
+build the solution I generated.  Youtube influencers... and the term really... gave "vibe coding" a bad name. Also it's often used as a pejorative.  I do this frequently, anytime someone mentions something not working right, I'll usually remark "vibe coded X" where X can be anything: bicycles, drive through microphones, airplanes (when they're shaky).  In this post I'm using the term mostly to describe building software without taking a moment to wrap your head around it.  As a "end" it's nothing to be proud of... but as a "means" used to produce something impressive with many moving parts, well, it's honestly a powerful tool.  
 
-So anyway, the failed sales pitch with alleged Anthropic origins (presumtions my own) eventually devolved into the ubiquitous Youtube personality's portrayal of 
+So anyway, the failed sales pitch of "vibe coding" with alleged Anthropic origins (citation needed) eventually devolved into the ubiquitous Youtube personality's portrayal of 
 
 > HEY EVERYONE, 
 > I BUILT THIS, 
 > LOOK AT THIS THING I BUILT EVEN THOUGH I CLEARLY DON'T HAVE ANY BACKGROUND IN WHATEVER THIS IS
+> CLICK LIKE AND SUBSCRIBE
 
 It's hard for me to speak to most of the solutions I build these days because I'm almost embarrassed that I'm not applying myself and resemble the cliche influencer churning out their week's worth of content.
 
-I was stopped by a client recently who asked, "Why are you embarrassed? Everything is vibe coded these days." and guess I didn't fully realize that most of the Enterprise world has moved past human written code for most of their software.
+I was stopped by a client recently who asked, "Why are you embarrassed? Everything is vibe coded these days." and I guess I didn't fully realize that most of the Enterprise world has moved past human written code for most of their software.
 
 GTA 6 released recently, and people are saying this might be the last AAA title to be hand-crafted.  Apparently they had built out such a perfect, hand-crafted code-base that they couldn't introduce AI coding without basically ruining the human-maintainable quality of the code.  
 
@@ -63,10 +64,10 @@ So my choices for saving the failed vibe-build are
 2. Collect context on ways to automate the chat app deployment, and then prompt "automate the chat app deployment by <insert context>"
 
 #### Option One
-Option one sounds appealing, and hey, maybe it will work, but it was technically already attempted in my original one-shot, so it isn't unreasonable to believe that option one is as likely to fail as the original prompt.
+Option one sounds appealing, and hey, maybe it would work, but it was technically already attempted in my original one-shot, so it isn't unreasonable to assume that option one is as likely to fail as the original prompt.
 
 #### Option Two
-Option two sounds more promising.  In fact, it should have already been specified in my initial prompt, but due to the fact that I'm vibe coding with out a background in a core detail of the system, I wasn't able to articulate the specification in my initial prompt.  Option two also sounds like the kind of thing that should have been built into my harness.  Maybe we'll touch on that later.
+Option two sounds more promising.  In fact, it should have already been specified in my initial prompt, but due to the fact that I'm vibe coding with out a background in a core detail of the system, I wasn't able to articulate the specification in my initial prompt.  Option two also sounds like the kind of thing that should have been built into my harness' system prompt.  Maybe we'll touch on that later.
 
 Most of my vibe-coding involves me having a deep technical background, so I wanted to blog my process around what it feels like to know absolutely nothing about M365 CLI, but still needing a solution.  
 
@@ -113,7 +114,7 @@ TL;DR, it's already implemented as a callback in src/chat-api/.
 
 #### Validate My New Plan
 
-Now I've bot an understanding of how I want it to break down the implementation into various procedures.  And I think I know enough about how this works to articulate my plan.  But I need to confirm before issuing the plan.  Don't read it too closely, its just a proposal to see if various operations can be performed, and in the way that I'm thinking.
+Now I've got an understanding of how I want it to break down the implementation into various procedures.  And I think I know enough about how this works to articulate my plan.  But I need to confirm before issuing the plan.  Don't read it too closely, its just a proposal to see if various operations can be performed, and in the way that I'm thinking.
 
 > Does this look feasible?  I want to make sure I'm understanding the technical details:
 > 
@@ -151,7 +152,7 @@ TL;DR it said "woah, woah" and waved it's arms, but basically said yes with the 
 - requires Global Administrator PIM
 - requires rework regarding the bot behavior so that it can be tested
 
-The conclusion is that PIM is a required manual step for initiating the automation (e.g. `azd up`).  This manual step must be taken once every 4 hours.  From an agentic perspective, this isn't a hard-blocker, but it is definitely annoying.
+The conclusion is that PIM is a required manual step for initiating the automation (e.g. `azd up`).  This manual step must be taken once every 4 hours.  From an agentic perspective, this isn't a hard-blocker, but it is definitely annoying --the platform I'm using should do more to be agentic-era ready.
 
 #### The Final Rework "One-Shot" Prompt
 
@@ -208,4 +209,4 @@ So the final prompt includes the following requirements:
 
 It cost a lot of time grasping the missing context, but now that I have it, I can go back to vibe coding... but at this point, it wasn't the same *content creator's* refrain of "LOOK AT THIS THING I DID EVEN THOUGH I DON'T KNOW HOW COMPUTERS WORK," so is it still vibe coding?  It's certainly not conventional software engineering... I'm gonna miss that but it does take a really long time, and frankly, people with money to pay for the craft never actually cared...
 
-Also, you might be wondering, "What ever happened to the m365 CLI he said he knew nothing about?" well... I finished reading the outputs of my exploratory prompt and decided I didn't need to know about that since I have Ruby and the REST API for Graph at my disposal.  I might be missing out, I guess we'll never know :)
+Also, you might be wondering, "What ever happened to the m365 CLI? He said he knew nothing about, but said almost nothing about it?" well... I finished reading the outputs of my exploratory prompt and decided I didn't need to know about that since I have Ruby and the REST API for Graph at my disposal.  I might be missing out, I guess we'll never know :)
