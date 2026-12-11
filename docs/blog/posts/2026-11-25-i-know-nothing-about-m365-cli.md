@@ -5,7 +5,7 @@ slug: i-know-nothing-about-m365-cli
 
 # How Can I Vibe Code When I Know Nothing About M365 CLI
 
-Sometimes I "vibe code" things, and it's difficult to look back at my knowledge and understand what was actually needed in order to 
+Sometimes I "vibe code" things, and it's difficult to look back at my knowledge and understand what was actually needed in order to...
 
 <!-- more -->
 
